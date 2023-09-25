@@ -1,4 +1,3 @@
-package Algorithms.Home_Works.HW_5;
 
 enum Color {
     RED,
